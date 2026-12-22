@@ -1,32 +1,31 @@
 '<!--{"desc": "Let it choose and read the properties of an H sections from the EU steel database and return it as matrix M that is passed to _make_H_table() macro"}-->
 #def _read_H_sections_EU$
-    #pre
-    #UI {"type": "dropdown", "keys": ["HD", "HEA"], "values": ["1", "2"]} id_H_section_type = 1
-    #if id_H_section_type≡1
-	    #hide
-        #read M from {library}/sections/steel/eu/HD.csv@R2C2 TYPE=R SEP=','
-        #end hide
-        #UI {"type": "dropdown", "keys": ["HD 260 x 114", "HD 260 x 142", "HD 260 x 172", "HD 260 x 54.1", "HD 260 x 68.2", "HD 260 x 93", "HD 320 x 127", "HD 320 x 158", "HD 320 x 198", "HD 320 x 245", "HD 320 x 74.2", "HD 320 x 97.6", "HD 360 x 134", "HD 360 x 147", "HD 360 x 162", "HD 360 x 179", "HD 360 x 196", "HD 400 x 1086", "HD 400 x 187", "HD 400 x 216", "HD 400 x 237", "HD 400 x 262", "HD 400 x 287", "HD 400 x 314", "HD 400 x 347", "HD 400 x 382", "HD 400 x 421", "HD 400 x 463", "HD 400 x 509", "HD 400 x 551", "HD 400 x 592", "HD 400 x 634", "HD 400 x 677", "HD 400 x 744", "HD 400 x 818", "HD 400 x 900", "HD 400 x 990"], "values": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37"]} id_HD_section = 1
-        #end pre
-        _make_H_table$(id_steel_section$=id_HD_section)
-    #else if id_H_section_type≡2
-        #hide
-        #read M from {library}/sections/steel/eu/HEA.csv@R2C2 TYPE=R SEP=','
-        #end hide
-        #UI {"type": "dropdown", "keys": ["HE 100 A", "HE 1000 A", "HE 120 A", "HE 140 A", "HE 160 A", "HE 180 A", "HE 200 A", "HE 220 A", "HE 240 A", "HE 260 A", "HE 280 A", "HE 300 A", "HE 320 A", "HE 340 A", "HE 360 A", "HE 400 A", "HE 450 A", "HE 500 A", "HE 550 A", "HE 600 A", "HE 650 A", "HE 700 A", "HE 800 A", "HE 900 A"], "values": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24"]} id_HEA_section = 1
-        #end pre
-        _make_H_table$(id_steel_section$=id_HEA_section)
-#end if
+	#pre
+	#UI {"type": "dropdown", "keys": ["HD", "HEA"], "values": ["1", "2"]} id_H_section_type = 1
+	#end pre
+	#if id_H_section_type≡1
+		#hide
+		#read M from {library}/sections/steel/eu/HD.csv@R2C2 TYPE=R SEP=','
+		#end hide
+		#pre
+		#UI {"type": "dropdown", "keys": ["HD 260 x 114", "HD 260 x 142", "HD 260 x 172", "HD 260 x 54.1", "HD 260 x 68.2", "HD 260 x 93", "HD 320 x 127", "HD 320 x 158", "HD 320 x 198", "HD 320 x 245", "HD 320 x 74.2", "HD 320 x 97.6", "HD 360 x 134", "HD 360 x 147", "HD 360 x 162", "HD 360 x 179", "HD 360 x 196", "HD 400 x 1086", "HD 400 x 187", "HD 400 x 216", "HD 400 x 237", "HD 400 x 262", "HD 400 x 287", "HD 400 x 314", "HD 400 x 347", "HD 400 x 382", "HD 400 x 421", "HD 400 x 463", "HD 400 x 509", "HD 400 x 551", "HD 400 x 592", "HD 400 x 634", "HD 400 x 677", "HD 400 x 744", "HD 400 x 818", "HD 400 x 900", "HD 400 x 990"], "values": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37"]} id_HD_section = 1
+		#end pre
+		_make_H_table$(id_steel_section$=id_HD_section)
+	#else if id_H_section_type≡2
+		#hide
+		#read M from {library}/sections/steel/eu/HEA.csv@R2C2 TYPE=R SEP=','
+		#end hide
+		#pre
+		#UI {"type": "dropdown", "keys": ["HE 100 A", "HE 1000 A", "HE 120 A", "HE 140 A", "HE 160 A", "HE 180 A", "HE 200 A", "HE 220 A", "HE 240 A", "HE 260 A", "HE 280 A", "HE 300 A", "HE 320 A", "HE 340 A", "HE 360 A", "HE 400 A", "HE 450 A", "HE 500 A", "HE 550 A", "HE 600 A", "HE 650 A", "HE 700 A", "HE 800 A", "HE 900 A"], "values": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24"]} id_HEA_section = 1
+		#end pre
+		_make_H_table$(id_steel_section$=id_HEA_section)
+	#end if
 #end def
 '<!--{"desc": "Create a table and all properties for an H sections from the EU steel database. It takes a matrix from _read_H_sections_EU macro and convert it to a table with all defined properties"}-->
 #def _make_H_table$(id_steel_section$)
-    '<div style="text-align: center;">
-	'<table class="bordered" style="text-align:center;width:15cm;margin: 5mm auto">
+	'<table class="bordered">
 	'<thead>
-	'<tr><th colspan="2">
-	'Caratteristiche sezione acciaio ad H
-    '</th>
-	'</tr> 
+	'<tr><th colspan="2">Caratteristiche sezione acciaio ad H</th></tr>
 	'</thead>
 	#hide
 	g = take(id_steel_section$; 1; M)*kg/m
@@ -38,41 +37,39 @@
 	r_2 = take(id_steel_section$; 7; M)*mm
 	A = take(id_steel_section$; 8; M)*cm^2
 	I_y = take(id_steel_section$; 9; M)*cm^4
-	W_y = take(id_steel_section$; 10; M)*cm^3
+	W_el,y = take(id_steel_section$; 10; M)*cm^3
 	W_pl,y = take(id_steel_section$; 11; M)*cm^3
-	i_y = take(id_steel_section$; 12; M)*cm
+	i_y = take(id_steel_section$; 12; M)*cm|mm
 	I_z = take(id_steel_section$; 13; M)*cm^4
-	W_z = take(id_steel_section$; 14; M)*cm^3
+	W_el,z = take(id_steel_section$; 14; M)*cm^3
 	W_pl,z = take(id_steel_section$; 15; M)*cm^3
-	i_z = take(id_steel_section$; 16; M)*cm
+	i_z = take(id_steel_section$; 16; M)*cm|mm
 	I_T = take(id_steel_section$; 17; M)*cm^4
 	I_w = take(id_steel_section$; 18; M)*cm^6
-    #end hide
+	#end hide
 	'<tbody>
 	'<tr><td>'g'</td><td>'A'</td></tr>
 	'<tr><td>'h'</td><td>'b'</td></tr>
 	'<tr><td>'t_w'</td><td>'t_f'</td></tr>
 	'<tr><td>'r_1'</td><td>'r_2'</td></tr>
 	'<tr><td>'I_y'</td><td>'I_z'</td></tr>
-	'<tr><td>'W_y'</td><td>'W_z'</td></tr>
+	'<tr><td>'W_el,y'</td><td>'W_el,z'</td></tr>
 	'<tr><td>'W_pl,y'</td><td>'W_pl,z'</td></tr>
 	'<tr><td>'i_y'</td><td>'i_z'</td></tr>
 	'<tr><td>'I_T'</td><td>'I_w'</td></tr>
 	'</tbody>
 	'</table>
-	'</div>
 #end def
 '<!--{"desc": "Create a steel section from the EU database. It will display a table with all geometric properties defined"}-->
 #def new_steel_section$
-    #pre
-		#UI {"type": "radio", "keys": ["H", "L"], "values": ["1","2"]} id_steel_section_type = 1
-		#if id_steel_section_type≡1
-		#end pre
+	#pre
+	#UI {"type": "radio", "keys": ["H", "L"], "values": ["1","2"]} id_steel_section_type = 1
+	#end pre
+	#if id_steel_section_type≡1
 		_read_H_sections_EU$
-		#else if id_steel_section_type≡2
-			'Sezione a L TODO
-			#end pre
-		#end if
+	#else if id_steel_section_type≡2
+		'Sezione a L TODO
+	#end if
 #end def
 '<!--CalcpadCE Metadata-->
-'<!--{"fileInfo":{"title":"steel_eu","project":"","author":"","createdAt":"2026-12-21T13:22:32.922Z","lastUpdatedBy":"","lastUpdatedAt":"2026-12-21T14:51:00.227Z","reviewedBy":"","reviewedAt":"","programVersion":"8.0.0-beta4"}}-->
+'<!--{"fileInfo":{"title":"steel_eu","project":"","author":"Nicola Meoli","createdAt":"2026-12-22T12:54:06.468Z","lastUpdatedBy":"Nicola Meoli","lastUpdatedAt":"2026-12-22T12:54:06.468Z","reviewedBy":"","reviewedAt":"","programVersion":"8.0.0-beta4"}}-->
