@@ -1,0 +1,27 @@
+#html
+<style>
+.err {
+  font-size: 30px;
+}
+</style>
+#end html
+'<!--{"desc": "Check if two values are similar", "paramTypes": ["value","value","value"], "paramDesc": ["first value","second value","tollerance between the two values"]}-->
+#def check$(a$; b$; tol$)
+    #if abs(a$-b$) ≤ abs(tol$)
+		a$'is ~'b$'<span class="ok"> Ok ✓</span>
+	#else
+		a$'is not'b$'<span class="err"> NO ✖</span>
+	#end if
+#end def
+'<!--{"desc": "Check if two vectors are similar", "paramTypes": ["vector","vector","vector"], "paramDesc": ["first vector","second vector","tollerances for each value inside the the two vectors"]}-->
+#def check_vector$(a$; b$; tol$)
+    #for i = 1:len(a$)
+        #if abs(a$.i-b$.i) ≤ abs(tol$.i)
+            a$.i'is ~'b$.i'<span class="ok"> Ok ✓</span>
+        #else
+            a$.i'is not'b$.i'<span class="err"> NO ✖</span>
+        #end if
+    #loop
+#end def
+'<!--CalcpadCE Metadata-->
+'<!--{"fileInfo":{"title":"utils","project":"","author":"","createdAt":"2026-12-22T08:24:35.924Z","lastUpdatedBy":"","lastUpdatedAt":"2026-12-22T09:18:32.152Z","reviewedBy":"","reviewedAt":"","programVersion":"8.0.0-beta4"}}-->

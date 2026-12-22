@@ -1,0 +1,14 @@
+#LibraryPath C:\Users\nicola\Google Drive\CALCPAD TEMPLATES\Calcpad-worksheets\functions
+#include {library}/sections/steel_eu.cpd
+#include {library}/utils_tests.cpd
+'HEA 160A
+new_steel_section$
+check$(I_y; 1673cm^4; 1cm^4)
+check$(i_z; 39mm; 1mm)
+'HD 360x147
+new_steel_section$
+check$(W_pl,z; 1371cm^3; 2cm^3)
+check$(W_el,y; 2591cm^3; 20cm^3)
+'<!--CalcpadCE Metadata-->
+'<!--{"uiOverrides":{"id_HD_section:1":"14","id_H_section_type:1":"2","id_HEA_section:1":"5"}}-->
+'<!--{"fileInfo":{"title":"test_steel_eu","project":"","author":"Nicola Meoli","createdAt":"2026-12-22T12:56:20.696Z","lastUpdatedBy":"Nicola Meoli","lastUpdatedAt":"2026-12-22T12:56:20.696Z","reviewedBy":"","reviewedAt":"","programVersion":"8.0.0-beta4"}}-->
