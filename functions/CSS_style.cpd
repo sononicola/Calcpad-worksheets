@@ -1,0 +1,72 @@
+#val
+#html
+<style>
+  /* Base size for body text and equations. Everything in % scales with this. */
+  body {
+    font-size: 11pt;
+  }
+  .eq, input[type="text"], table.matrix,
+  .eq small var, .eq small i {
+    font-family: "Georgia Pro", "Century Schoolbook", "Times New Roman", Times, serif;
+  }
+  .eq var { font-size: 11.5pt; }      /* variable names */
+  .eq i { font-size: 10pt; }          /* units */
+  .eq sub { font-size: 85%; }         /* subscripts */
+  .eq small { font-size: 70%; }       /* n-ary limits */
+  .eq small var { font-size: 8.5pt; }
+  .eq small i { font-size: 6pt; }
+  .matrix .td { font-size: 10pt; }    /* matrix cells */
+  input[type="text"] { font-size: 10pt; }
+  .nary {
+    font-family: "Georgia Pro Light", "Georgia Pro", serif;
+    font-weight: 300;
+    font-size: 240%;
+  }
+  /* Tables */
+  table.bordered {
+    text-align:center;
+    width:15cm;
+    margin: 5mm auto;
+  }
+  table.bordered th {
+    background-color: #F0F0F0;
+    border: solid 1pt #AAAAAA;
+    padding: 4pt 8pt;
+    min-width: 2em;
+    text-align: center;
+  }
+  table.bordered td {
+    border: solid 1pt #CCCCCC;
+    padding: 4pt 8pt;
+    min-width: 2em;
+    height: 1.6em;
+  }
+  /* UI Controls */
+  .calcpad-ui-input.highlight { background-color: #eeeeee; border: 1px solid #aaaaaa; }
+  .calcpad-ui-dropdown.primary { font-weight: 600; }
+  .calcpad-ui-radio.compact .calcpad-ui-radio-label { margin-right: 4px; }
+  .calcpad-ui-checkbox.switch { accent-color: #2a8f3f; }
+  .calcpad-ui-datagrid.bordered { border: 2px solid #444444; }
+  p.boxed { border: 1px solid #cccccc; padding: 2px 4px; }
+  /* Markdown Elements */
+  blockquote {
+    margin: 0.8em 0;
+    padding: 2px 12px;
+    border-left: 3px solid #9999aa;
+    color: #444455;
+  }
+  pre { background: #f6f6f6; border: 1pt solid #dddddd; padding: 6px 10px; overflow-x: auto; }
+  code { background: #f2f2f2; padding: 0 2px; }
+  pre code { background: none; padding: 0; }
+  thead th { background: #f0f0f0; border: 1pt solid #aaaaaa; padding: 4px 8px; text-align: left; }
+  tbody td { border: 1pt solid #cccccc; padding: 4px 8px; }
+  ul.contains-task-list { list-style: none; padding-left: 1.2em; }
+  li.task-list-item input[type="checkbox"] { margin-right: 6px; }
+  ins { text-decoration: underline; text-decoration-color: #44aa77; }
+  del { color: #888888; }
+  hr { border: 0; border-top: 1pt solid #cccccc; margin: 1em 0; }
+</style>
+#end html
+#end val
+'<!--CalcpadCE Metadata-->
+'<!--{"fileInfo":{"title":"CSS_style","project":"","author":"","createdAt":"2026-12-22T12:41:25.968Z","lastUpdatedBy":"","lastUpdatedAt":"2026-12-22T12:48:18.263Z","reviewedBy":"","reviewedAt":"","programVersion":"8.0.0-beta4"}}-->

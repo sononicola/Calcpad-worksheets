@@ -1,8 +1,11 @@
 '<!--Modify the line below with your library path-->
-#LibraryPath C:\Users\nicola\Google Drive\CALCPAD TEMPLATES\Calcpad-worksheets\functions 
+#LibraryPath C:\Users\nicola\Google Drive\CALCPAD TEMPLATES\Calcpad-worksheets\functions
 #include {library}/sections/steel_eu.cpd
+'<!--Modify the file CSS_style.cpd to change some CSS styles-->
+#include {library}/CSS_style.cpd
 new_steel_section$
+
 '<!--{"pdf":{"format":"A4","orientation":"portrait","marginTop":"3cm","marginBottom":"3cm","marginLeft":"2cm","marginRight":"2cm","showPageNumbers":true,"showDate":true,"showTitle":true,"dateTimeFormat":"dd/M/yyyy HH:mm","headerFooterLines":"both","lineColor":"#b3b3b3"}}-->
 '<!--CalcpadCE Metadata-->
-'<!--{"uiOverrides":{"id_HD_section:1":"3","id_steel_section_type:1":"1","id_H_section_type:1":"1","id_HEA_section:1":"4"}}-->
-'<!--{"fileInfo":{"title":"Example of how to use the steel database","project":"","author":"","createdAt":"2026-12-21T08:40:26.402Z","lastUpdatedBy":"","lastUpdatedAt":"2026-12-21T15:03:21.497Z","reviewedBy":"","reviewedAt":"","programVersion":"8.0.0-beta4"}}-->
+'<!--{"uiOverrides":{"id_HD_section:1":"3","id_steel_section_type:1":"1","id_H_section_type:1":"1"}}-->
+'<!--{"fileInfo":{"title":"main_steelSection","project":"","author":"Nicola Meoli","createdAt":"2026-12-22T12:53:24.560Z","lastUpdatedBy":"Nicola Meoli","lastUpdatedAt":"2026-12-22T12:53:24.560Z","reviewedBy":"","reviewedAt":"","programVersion":"8.0.0-beta4"}}-->
